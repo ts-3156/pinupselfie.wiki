@@ -1,6 +1,3 @@
-About Design
-========
-
 ## デザインについて
 
 bijostagramを参考にさせていただきました。
