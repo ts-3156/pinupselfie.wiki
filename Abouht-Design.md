@@ -1,5 +1,3 @@
-## デザインについて
-
 bijostagramを参考にさせていただきました。
 
 bijostagram - Cute girls on Instagram.
