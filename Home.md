@@ -23,3 +23,7 @@ Memo
   :source_user_id_str => "147464331"
 }
 ```
+
+### About specifying media size
+
+https://dev.twitter.com/overview/api/entities-in-twitter-objects
